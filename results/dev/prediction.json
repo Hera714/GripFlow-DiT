@@ -1,0 +1,72 @@
+{
+  "split": "dev",
+  "mode": "matched",
+  "seed": 17,
+  "nfe": 4,
+  "chunk": 12,
+  "decoder": 53024,
+  "source": "06733b6adca817bb3a1671aff393da29d682f6df7178b38dc1d48aec2dfee757",
+  "cached": true,
+  "files": [
+    {
+      "file": "000.npz",
+      "sha256": "6e0e5b2484815b3c06fa7580600c7817dafeb70d868570426889b2a03b740b18",
+      "seconds": 3.0525468999985605
+    },
+    {
+      "file": "001.npz",
+      "sha256": "43cd850bd7980c616006e86d388c490fe363109643bfdda98bf02f17640f0075",
+      "seconds": 3.0147085999997216
+    },
+    {
+      "file": "002.npz",
+      "sha256": "d599fd7127cc2a362ac4265bfa98eacc19494ffb8d3bb43dd6c66cc372d6b7a0",
+      "seconds": 3.1108212000035564
+    },
+    {
+      "file": "003.npz",
+      "sha256": "7ccbf0ade19627e3fc70f7a50755d6c3d0deded24af354ae6a23feef608bb546",
+      "seconds": 2.998381600002176
+    },
+    {
+      "file": "004.npz",
+      "sha256": "569a14fa34d25fd944a6bc8473fa8db8344b0bb3071000eb69f77e87e92b35e9",
+      "seconds": 3.0835345999948913
+    },
+    {
+      "file": "005.npz",
+      "sha256": "a193926ad89083622df1cf7c338849be8d7b0e74fac11ba95a27e7306917252a",
+      "seconds": 3.6642738999944413
+    },
+    {
+      "file": "006.npz",
+      "sha256": "933b177410ac63d865847b00c051ee35b4430b67d39bb8ef01997b7ee9871e61",
+      "seconds": 4.281820299998799
+    },
+    {
+      "file": "007.npz",
+      "sha256": "9fbaa7449fddc09ac2de62957ed62ac3d65e32d8a5b1e8a0e47b04484d60085b",
+      "seconds": 4.077958299996681
+    },
+    {
+      "file": "008.npz",
+      "sha256": "5baa9ed03c9afc4f2f89c6f4c7b9164d01285dbef51706d9ec6d9c88b6f61a3e",
+      "seconds": 4.049712599997292
+    },
+    {
+      "file": "009.npz",
+      "sha256": "56e88c686b412d86f589e0cdab2340f526bc1fcbab0fe8e6ecf4c3724699547b",
+      "seconds": 3.8490233999982593
+    },
+    {
+      "file": "010.npz",
+      "sha256": "9b0b1057c43d8c9cac741517630287af6a41aaef9f72828506fcbe992f613b9a",
+      "seconds": 3.72476579999784
+    },
+    {
+      "file": "011.npz",
+      "sha256": "404600f668cf907ce9066bb9f655f8b3856dad60f780df89c0a51a0a34c3325b",
+      "seconds": 3.6907228999989456
+    }
+  ]
+}

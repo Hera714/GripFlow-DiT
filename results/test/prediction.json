@@ -1,0 +1,132 @@
+{
+  "split": "test",
+  "mode": "matched",
+  "seed": 17,
+  "nfe": 4,
+  "chunk": 12,
+  "decoder": 53024,
+  "source": "e1801fd96ce56caddb336e10e50149348523a01fd824cf4945e1227d788c421b",
+  "cached": true,
+  "files": [
+    {
+      "file": "000.npz",
+      "sha256": "8a3460841435ab06984fd9b8521ebf0dc8f6154fe38b6a50a5d66b9a298dd5ee",
+      "seconds": 3.186256000000867
+    },
+    {
+      "file": "001.npz",
+      "sha256": "c8d6bcfb208ea55c896e41df33b72aa10f6dc0e7c603fc8fb8e6df59dfcf6810",
+      "seconds": 3.1052198999968823
+    },
+    {
+      "file": "002.npz",
+      "sha256": "19a6415e30df1390c33be7511026ca8840c53932a23a4a491db7bed49da8f569",
+      "seconds": 3.068589000002248
+    },
+    {
+      "file": "003.npz",
+      "sha256": "e7dce03d0d1422b0fa0f43d16070417e236c4aa2de2e3e3fef2395e6feb42aa3",
+      "seconds": 2.9853564000004553
+    },
+    {
+      "file": "004.npz",
+      "sha256": "ea5d78c116587f81550477f255044059ebb60d373a501417bcc9fe5d1b5cabaa",
+      "seconds": 2.9956868999943254
+    },
+    {
+      "file": "005.npz",
+      "sha256": "8655acb912ffce54d9f45951b90052def9f79d996b064acfc31c1993f19e8de7",
+      "seconds": 3.0534804000053555
+    },
+    {
+      "file": "006.npz",
+      "sha256": "0761049c734af316ba86a499f8cc4bae74076470665a5147bf5fece6c4549996",
+      "seconds": 3.053698199997598
+    },
+    {
+      "file": "007.npz",
+      "sha256": "3aa0436f2cc0d7664b46f88ac15c3d8fd1a8ee2682c6015752cb5409b8050f7f",
+      "seconds": 3.33739549999882
+    },
+    {
+      "file": "008.npz",
+      "sha256": "b8ec4afb1243fb7515043541f8d88684457b57e4b4d539b832bcc9225d560fee",
+      "seconds": 3.91026039999997
+    },
+    {
+      "file": "009.npz",
+      "sha256": "5f313aed414ae58ade5a52d1dc5dd04403702698f29b19353fec9128385706cb",
+      "seconds": 4.056212299998151
+    },
+    {
+      "file": "010.npz",
+      "sha256": "74a4f03283c6b6b9923ec1d210ddfeb314a2f71c9bfbb2021e00b5adfac57230",
+      "seconds": 4.017144800003734
+    },
+    {
+      "file": "011.npz",
+      "sha256": "7fdfd958a96494a5f0f05b7dc959dcb187a61f101eb6761d778e50228239bdf2",
+      "seconds": 3.0893333999993047
+    },
+    {
+      "file": "012.npz",
+      "sha256": "59a880fe714182f5d095085f5c53f85e835448f48d5437b5e762f49b38cc86e3",
+      "seconds": 3.040276499996253
+    },
+    {
+      "file": "013.npz",
+      "sha256": "4718d0957e4013ee19dad05ac1c6e5b2ea47bbe6d707fd14a05f89a492a34dd0",
+      "seconds": 2.9992868000044837
+    },
+    {
+      "file": "014.npz",
+      "sha256": "6c563ed2a30ab339a62af254e75398ce82aaf842e4a074aca9cff37af7a8e87d",
+      "seconds": 3.071958900000027
+    },
+    {
+      "file": "015.npz",
+      "sha256": "cc207ccd1fa1a589a2d2ce4ab4762ccdd9ce00a468f3f528a414ac50551e44dd",
+      "seconds": 2.9962458000009065
+    },
+    {
+      "file": "016.npz",
+      "sha256": "5ed6eb2a2db56c540de71397e3e6d0ee1c9de73cb7fe2c12ca29cc99c5b18825",
+      "seconds": 2.9905160999987856
+    },
+    {
+      "file": "017.npz",
+      "sha256": "63e5fec5e407745e88a1d357f2ec11bbab33a0f93d8ea3955d94d4152ed85d55",
+      "seconds": 2.9830186999970465
+    },
+    {
+      "file": "018.npz",
+      "sha256": "06e873ed519ecdfb2166dee6a92788b1cb2926f58bc60a53c8f5205d618cc3ab",
+      "seconds": 3.021643200001563
+    },
+    {
+      "file": "019.npz",
+      "sha256": "049ecaa070332ffd41438384595b947b178af7d21fec7d619bd7189dac5f76f1",
+      "seconds": 3.1053213000050164
+    },
+    {
+      "file": "020.npz",
+      "sha256": "0f130e0bcc477b44f791754da7e480554fc40e635595dce4581a6c5e5f7ce5bf",
+      "seconds": 3.097531400002481
+    },
+    {
+      "file": "021.npz",
+      "sha256": "500b12b826dd1e364def672a8400c24700ec940daa2e96f1accb1b850f7b9ec6",
+      "seconds": 3.030395800000406
+    },
+    {
+      "file": "022.npz",
+      "sha256": "6c3c29b9401dec66d4093fe8c5c6373e9f1bfbd88bb737313fe7969984155159",
+      "seconds": 3.056771600000502
+    },
+    {
+      "file": "023.npz",
+      "sha256": "e33d719df446c15719ade1cd698512fa29e9d171ffcab34a3da208277ff3b854",
+      "seconds": 3.170404700002109
+    }
+  ]
+}

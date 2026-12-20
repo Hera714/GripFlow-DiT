@@ -1,0 +1,78 @@
+{
+  "split": "fresh",
+  "mode": "none",
+  "device": "cpu",
+  "threads": 4,
+  "torch": "2.15.0+cpu",
+  "numpy": "2.1.3",
+  "seed": 17,
+  "chunk": 12,
+  "nfe": 4,
+  "flow": 53023,
+  "decoder": 53024,
+  "weights": [
+    "a45d6809e3be111966fc9c61cb08dcf9adfe1ebf1fcd1300025d6b9a4fffd033",
+    "752194f6e79a6147c16f40581483c81863a779a4d77436c95c3b945af7ce559c"
+  ],
+  "flow_sha256": "ab5146d1d869ee56422a95d46a03e8cd2efa5bb7be6d2d25049ed4bdde7a9f5c",
+  "decoder_sha256": "d9f1901c2550647f920ccae013f7c380ed46c9e0dafcbe9c438c2bcdb01d2509",
+  "permutation": null,
+  "files": [
+    {
+      "file": "000.npz",
+      "input_sha256": "7d3b4b47329da946bbf9202242fd6a288c60123e622706406b66cc028638a954",
+      "seed": 117000,
+      "seconds": 1.753471999996691,
+      "sha256": "1084ef55bcb91fe10606b08fe680d9d802b3ec115d50c756095e95a9f2af24a4"
+    },
+    {
+      "file": "001.npz",
+      "input_sha256": "8708a8d3fb992f07bd6b6e9aa191ed73e9a7932e27e066677dd3cc71a637eb93",
+      "seed": 117001,
+      "seconds": 1.7319121999971685,
+      "sha256": "da4a0e4f3dd8e930df4c5a3bc2005476a0e367d22f2bd8ca9ce8e3d2aa99d8ef"
+    },
+    {
+      "file": "002.npz",
+      "input_sha256": "b602375ef7882d809c58aa8aae971049f52960850fa16b1d19c65956a0042ebf",
+      "seed": 117002,
+      "seconds": 1.708273600001121,
+      "sha256": "2126323e07bbe8f7df9bec90f7491cf71a9ee6addf3364e727da112b61309635"
+    },
+    {
+      "file": "003.npz",
+      "input_sha256": "b85810a0ad29d4442779c6900bd6c1985a086705f0adbef4e581b6b818390775",
+      "seed": 117003,
+      "seconds": 1.6863225000051898,
+      "sha256": "7bbdb9ce93d13f6a03783e51364519769c8d7455d44cf882d8cc4297706bcdf3"
+    },
+    {
+      "file": "004.npz",
+      "input_sha256": "9f9638bc0297ebc64d65f5107952faf8cf46faab5267691c87531181f5d8ac20",
+      "seed": 117004,
+      "seconds": 1.5403816999969422,
+      "sha256": "65f6661a7527679ce50f44c324fc78fe5110264b466806c3383f2f691ff01adb"
+    },
+    {
+      "file": "005.npz",
+      "input_sha256": "fb4b582546ad6fec9deffea6ab9cb25a5b797b51dff2646d33b868876d97d57c",
+      "seed": 117005,
+      "seconds": 1.5999025999990408,
+      "sha256": "0dd0c41cdf6061380156beae6f70fcbd9a4b2b6641b898f6bb7f68695718341d"
+    },
+    {
+      "file": "006.npz",
+      "input_sha256": "ca0ae953a4e48c4112748bcdf4bf7e13e067d003df022875ed772d2dee88bc46",
+      "seed": 117006,
+      "seconds": 1.8047766000017873,
+      "sha256": "c564bc53c58e63e38d68af2072b6f146ee1f4ee93cfba61bd839aafa7b0263d6"
+    },
+    {
+      "file": "007.npz",
+      "input_sha256": "2e7030872aaf217fad0c895a84e0f9efe1b0f951fcf36d53c7bc59cc9180ddc2",
+      "seed": 117007,
+      "seconds": 1.9570423000041046,
+      "sha256": "5ce1b41d60979e8935c59b00879ffef0ad18fd1d79435953280532c78ef315bf"
+    }
+  ]
+}

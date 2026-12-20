@@ -1,0 +1,498 @@
+{
+  "split": "fresh",
+  "metrics": {
+    "matched": {
+      "changed": {
+        "n": 10,
+        "parents": 8,
+        "points": 8.0,
+        "mean": 0.8,
+        "ci95": [
+          0.5555555555555556,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "false_change": {
+        "n": 6,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all": {
+        "n": 16,
+        "parents": 8,
+        "points": 14.0,
+        "mean": 0.875,
+        "ci95": [
+          0.6875,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "rgb": {
+        "n": 20,
+        "parents": 8,
+        "points": 18.0,
+        "mean": 0.9,
+        "ci95": [
+          0.7777777777777778,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "both": {
+        "n": 10,
+        "parents": 8,
+        "points": 8.0,
+        "mean": 0.8,
+        "ci95": [
+          0.5555555555555556,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "joint": {
+        "n": 10,
+        "parents": 8,
+        "points": 8.0,
+        "mean": 0.8,
+        "ci95": [
+          0.5555555555555556,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "failed": 0,
+      "below": 6,
+      "missing": 0
+    },
+    "swapped": {
+      "changed": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "false_change": {
+        "n": 6,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all": {
+        "n": 16,
+        "parents": 8,
+        "points": 6.0,
+        "mean": 0.375,
+        "ci95": [
+          0.1875,
+          0.5
+        ],
+        "valid_draws": 10000
+      },
+      "rgb": {
+        "n": 20,
+        "parents": 8,
+        "points": 2.0,
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.2222222222222222
+        ],
+        "valid_draws": 10000
+      },
+      "both": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "joint": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "failed": 0,
+      "below": 6,
+      "missing": 0
+    },
+    "shuffle": {
+      "changed": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "false_change": {
+        "n": 6,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all": {
+        "n": 16,
+        "parents": 8,
+        "points": 6.0,
+        "mean": 0.375,
+        "ci95": [
+          0.1875,
+          0.5
+        ],
+        "valid_draws": 10000
+      },
+      "rgb": {
+        "n": 20,
+        "parents": 8,
+        "points": 10.0,
+        "mean": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "valid_draws": 10000
+      },
+      "both": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "joint": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "failed": 0,
+      "below": 6,
+      "missing": 0
+    },
+    "none": {
+      "changed": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "false_change": {
+        "n": 6,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all": {
+        "n": 16,
+        "parents": 8,
+        "points": 6.0,
+        "mean": 0.375,
+        "ci95": [
+          0.1875,
+          0.5
+        ],
+        "valid_draws": 10000
+      },
+      "rgb": {
+        "n": 20,
+        "parents": 8,
+        "points": 10.0,
+        "mean": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "valid_draws": 10000
+      },
+      "both": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "joint": {
+        "n": 10,
+        "parents": 8,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "failed": 0,
+      "below": 6,
+      "missing": 0
+    }
+  },
+  "delta_vs_matched": {
+    "swapped": {
+      "changed": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "false_change": {
+        "n": 6,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all": {
+        "n": 16,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.5,
+        "ci95": [
+          -0.6875,
+          -0.3125
+        ],
+        "valid_draws": 10000
+      },
+      "rgb": {
+        "n": 20,
+        "parents": 8,
+        "points": -16.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "both": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "joint": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "shuffle": {
+      "changed": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "false_change": {
+        "n": 6,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all": {
+        "n": 16,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.5,
+        "ci95": [
+          -0.6875,
+          -0.3125
+        ],
+        "valid_draws": 10000
+      },
+      "rgb": {
+        "n": 20,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.4,
+        "ci95": [
+          -0.5,
+          -0.2777777777777778
+        ],
+        "valid_draws": 10000
+      },
+      "both": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "joint": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "none": {
+      "changed": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "false_change": {
+        "n": 6,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all": {
+        "n": 16,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.5,
+        "ci95": [
+          -0.6875,
+          -0.3125
+        ],
+        "valid_draws": 10000
+      },
+      "rgb": {
+        "n": 20,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.4,
+        "ci95": [
+          -0.5,
+          -0.2777777777777778
+        ],
+        "valid_draws": 10000
+      },
+      "both": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "joint": {
+        "n": 10,
+        "parents": 8,
+        "points": -8.0,
+        "mean": -0.8,
+        "ci95": [
+          -1.0,
+          -0.5555555555555556
+        ],
+        "valid_draws": 10000
+      }
+    }
+  },
+  "draws": 10000,
+  "seed": 17,
+  "cluster": "parent"
+}

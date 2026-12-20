@@ -1,0 +1,43 @@
+{
+  "split": "fresh",
+  "predictions": {
+    "000.npz": "1084ef55bcb91fe10606b08fe680d9d802b3ec115d50c756095e95a9f2af24a4",
+    "001.npz": "da4a0e4f3dd8e930df4c5a3bc2005476a0e367d22f2bd8ca9ce8e3d2aa99d8ef",
+    "002.npz": "2126323e07bbe8f7df9bec90f7491cf71a9ee6addf3364e727da112b61309635",
+    "003.npz": "7bbdb9ce93d13f6a03783e51364519769c8d7455d44cf882d8cc4297706bcdf3",
+    "004.npz": "65f6661a7527679ce50f44c324fc78fe5110264b466806c3383f2f691ff01adb",
+    "005.npz": "0dd0c41cdf6061380156beae6f70fcbd9a4b2b6641b898f6bb7f68695718341d",
+    "006.npz": "c564bc53c58e63e38d68af2072b6f146ee1f4ee93cfba61bd839aafa7b0263d6",
+    "007.npz": "5ce1b41d60979e8935c59b00879ffef0ad18fd1d79435953280532c78ef315bf"
+  },
+  "reports": {
+    "directions.csv": "bcea7bd279d4c9c5447963c96db325bf4a3e83131f627af3cb7f63040588cd32",
+    "events.csv": "106c98f715f9a73960125037c38a08d7e1a29cee2c2e4b1d51be0698941402b8",
+    "extra.json": "5de588237d41ff6695071e43973f72f65fc9ac166e48af4d86317a06fedde64e",
+    "horizons.csv": "3d0b408677a3dfe4c13aedb3ed82294e8412133c3d08db8a333d976c24b9c3da",
+    "pairs.csv": "5cfd7414fc178eec0ad45d3f553d10fe118131ca39f3e72a5f3eeedd24a6fb6b",
+    "positions.csv": "8cc4120ce97a0578eb2727a9db7437527282186fd6059c608cd16abd1d38b870",
+    "rgb_tracking.csv": "05aeb783bed676abc3dc783e4f66a0e9ccd66139f84ecb47eed22b66f99b6d92",
+    "static.csv": "a4cc34855362ee3695393497b163cd9bace732a5a877aaf22fe55912e7cb527f",
+    "static_frames.csv": "a55cb9a095acfce76fe89a7b05c5406dd2d558d4f63bba824db26dcef594ab93",
+    "summary.json": "2b60665916cc2cca78ac7320ff8a1137ff37892e81568a51fab9ccb66bd6b8a1",
+    "windows.csv": "579529930b63408e2bda38c7280e097d42c4caf39db24d18c0a34b7bdb786c29"
+  },
+  "manifest": "e8250b594e769b9db416d99e4017206d481a56f62aa5f8a9771950ea48c7292d",
+  "code": {
+    "run.py": "168d591aaaca9cdadadcc36cedb4cd459b6e0774fd4bc67bca4686d16132f289",
+    "generate.py": "be7511ba1fdf3d63336e92f058eb42dda2b291fd68de495177aebdfca9d4b08e",
+    "score/__init__.py": "981ff0b9be86c82971ed1822f00d236cff6537bad862b0358f7f1311a2fefeee",
+    "score/data.py": "82337154ea5a90e26b05f2be9719daa83a846ea237adf807e675b5be9f02ebe2",
+    "score/details.py": "9eba3db3c11e1fd6cb2d7c89e132480bcd31a5c9ff043599475640b421c5f495",
+    "score/footprint.py": "dc84af4176895a8f5f90c9070a0437b9e41d296414d75102d760335ec36acbe2",
+    "score/metrics.py": "19c4e72ee756d18dff3d0cf9588c5e2696e8fa4e38a81ef2f8d38918aeae9a1b",
+    "score/net.py": "41814f9cfa016a68d1daa5e263ce62ee3bfebfdf7d87c9fbac90a898d7c51dc9",
+    "score/pixels.py": "18c5a08a90ad219de12faae2141671e90438d51069b63bcabb8967412d3ec357",
+    "score/quality.py": "8ee29bd2667fa42624d0a7073e274306bb7e7a93fa5fe4f35f03a09c129b7662",
+    "score/tracker.py": "586f80349861cc97e7ce709460a87416af2e433aab1f8890461daa4e59e7e2ac"
+  },
+  "numpy": "2.1.3",
+  "torch": "2.15.0+cpu",
+  "seconds": 8.057229300000472
+}

@@ -1,0 +1,14 @@
+{
+  "job": 53021,
+  "detail": 53024,
+  "seed": 17,
+  "chunk": 12,
+  "nfe": 4,
+  "sha256": {
+    "runs/53019/full/action.pt": "7216f7c284af841b099acfcc0295c6375226cdd66dd7762e7806555710962849",
+    "runs/53020/vae.pt": "a45d6809e3be111966fc9c61cb08dcf9adfe1ebf1fcd1300025d6b9a4fffd033",
+    "runs/53021/flow.pt": "4bbcdfeab00d6b2f01e3cb1675d35ae941c07f62a5331ae16e0dd5a0d9bec59f",
+    "weights/visual.pt": "b39996d265d1b88cf7c4b452e01ba4522511b137a35e8b141b1f03f8cd6b75de",
+    "runs/53024/vae.pt": "d9f1901c2550647f920ccae013f7c380ed46c9e0dafcbe9c438c2bcdb01d2509"
+  }
+}

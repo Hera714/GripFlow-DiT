@@ -1,0 +1,505 @@
+{
+  "task": "RGB image diagnostics only. These metrics do not change the fixed branch scorer.",
+  "split": "dev",
+  "parents": 12,
+  "branches": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "frame_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98,
+    100,
+    102,
+    104,
+    106,
+    108,
+    110,
+    112,
+    114,
+    116,
+    118,
+    120,
+    122,
+    124,
+    126,
+    128,
+    130,
+    132,
+    134,
+    136,
+    138,
+    140,
+    142,
+    144,
+    146,
+    148,
+    150,
+    152,
+    154,
+    156,
+    158,
+    160,
+    162,
+    164,
+    166,
+    168,
+    170,
+    172,
+    174,
+    176,
+    178,
+    180,
+    182,
+    184,
+    186,
+    188,
+    190,
+    192
+  ],
+  "hz": 10,
+  "draws": 10000,
+  "seed": 17,
+  "unit": "parent",
+  "frames": 5760,
+  "active": {
+    "mse": {
+      "n": 60,
+      "parents": 12,
+      "points": 21019.755717171567,
+      "mean": 350.32926195285944,
+      "ci95": [
+        277.04436514527714,
+        431.52798824539883
+      ],
+      "valid_draws": 10000
+    },
+    "psnr_db": {
+      "n": 60,
+      "parents": 12,
+      "points": 1383.0244786027558,
+      "mean": 23.0504079767126,
+      "ci95": [
+        22.080507263561902,
+        24.020882632281428
+      ],
+      "valid_draws": 10000
+    },
+    "rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 408.58034510489756,
+      "mean": 6.8096724184149595,
+      "ci95": [
+        6.072467938854187,
+        7.609614287875557
+      ],
+      "valid_draws": 10000
+    },
+    "delta_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 310.57550752665884,
+      "mean": 5.176258458777648,
+      "ci95": [
+        4.686021349188418,
+        5.677855945004473
+      ],
+      "valid_draws": 10000
+    },
+    "moving_delta_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1158.8183809633979,
+      "mean": 19.3136396827233,
+      "ci95": [
+        17.359063519540957,
+        21.26739183956844
+      ],
+      "valid_draws": 10000
+    },
+    "moving_luma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1055.8807401657104,
+      "mean": 17.598012336095174,
+      "ci95": [
+        15.39908392349879,
+        19.790900104443228
+      ],
+      "valid_draws": 10000
+    },
+    "moving_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1070.7282808137206,
+      "mean": 17.845471346895344,
+      "ci95": [
+        15.648907049040773,
+        20.037369718650016
+      ],
+      "valid_draws": 10000
+    },
+    "moving_miss": {
+      "n": 60,
+      "parents": 12,
+      "points": 6.094285437830737,
+      "mean": 0.10157142396384562,
+      "ci95": [
+        0.07849680875721912,
+        0.12482498715822964
+      ],
+      "valid_draws": 10000
+    },
+    "arm_luma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1102.8465757369995,
+      "mean": 18.380776262283327,
+      "ci95": [
+        16.04528629819552,
+        20.663140285015103
+      ],
+      "valid_draws": 10000
+    },
+    "arm_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1106.6525863022553,
+      "mean": 18.444209771704255,
+      "ci95": [
+        16.113839914458858,
+        20.720820329700217
+      ],
+      "valid_draws": 10000
+    },
+    "arm_miss": {
+      "n": 60,
+      "parents": 12,
+      "points": 3.6454008714128827,
+      "mean": 0.06075668119021471,
+      "ci95": [
+        0.04700785627207746,
+        0.07525028264106062
+      ],
+      "valid_draws": 10000
+    },
+    "grip_luma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1394.9710311889648,
+      "mean": 23.24951718648275,
+      "ci95": [
+        20.56735471844673,
+        25.870336569945017
+      ],
+      "valid_draws": 10000
+    },
+    "grip_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1410.208234771907,
+      "mean": 23.503470579531783,
+      "ci95": [
+        20.81258609664998,
+        26.132331419965148
+      ],
+      "valid_draws": 10000
+    },
+    "grip_miss": {
+      "n": 60,
+      "parents": 12,
+      "points": 10.088651199436987,
+      "mean": 0.16814418665728312,
+      "ci95": [
+        0.12734087588344545,
+        0.21036167784910018
+      ],
+      "valid_draws": 10000
+    },
+    "can_luma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 334.0816025733948,
+      "mean": 5.568026709556579,
+      "ci95": [
+        5.00797419309616,
+        6.165616773962975
+      ],
+      "valid_draws": 10000
+    },
+    "can_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 383.78164582486994,
+      "mean": 6.396360763747833,
+      "ci95": [
+        5.728320873582521,
+        7.1257670581823085
+      ],
+      "valid_draws": 10000
+    },
+    "can_miss": {
+      "n": 60,
+      "parents": 12,
+      "points": 6.814438390223902,
+      "mean": 0.11357397317039837,
+      "ci95": [
+        0.06237212944509609,
+        0.1725857231710558
+      ],
+      "valid_draws": 10000
+    },
+    "box_luma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 713.5271582603455,
+      "mean": 11.892119304339092,
+      "ci95": [
+        8.004350881973902,
+        16.919972946047782
+      ],
+      "valid_draws": 10000
+    },
+    "box_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 814.9832219231578,
+      "mean": 13.583053698719295,
+      "ci95": [
+        9.486715813263478,
+        18.768100068627653
+      ],
+      "valid_draws": 10000
+    },
+    "box_miss": {
+      "n": 60,
+      "parents": 12,
+      "points": 9.908821949965104,
+      "mean": 0.1651470324994184,
+      "ci95": [
+        0.07815933908919394,
+        0.26766982280844187
+      ],
+      "valid_draws": 10000
+    },
+    "grip_delta_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 1595.6227102699656,
+      "mean": 26.59371183783276,
+      "ci95": [
+        24.3210718508646,
+        28.818065324473945
+      ],
+      "valid_draws": 10000
+    },
+    "grip_delta_chroma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 158.0509336655345,
+      "mean": 2.634182227758908,
+      "ci95": [
+        2.497237393556603,
+        2.7893855922295967
+      ],
+      "valid_draws": 10000
+    },
+    "grip_stable_dd": {
+      "n": 60,
+      "parents": 12,
+      "points": 659.7028152095603,
+      "mean": 10.995046920159337,
+      "ci95": [
+        8.975881868396977,
+        13.157937641281105
+      ],
+      "valid_draws": 10000
+    },
+    "grip_flash": {
+      "n": 60,
+      "parents": 12,
+      "points": 2.064471072943059,
+      "mean": 0.03440785121571765,
+      "ci95": [
+        0.027482753331503445,
+        0.041890293506517746
+      ],
+      "valid_draws": 10000
+    },
+    "can_delta_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 157.74120876713425,
+      "mean": 2.629020146118904,
+      "ci95": [
+        2.1462282973544267,
+        3.1565738678562907
+      ],
+      "valid_draws": 10000
+    },
+    "can_delta_chroma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 89.23041198426976,
+      "mean": 1.4871735330711628,
+      "ci95": [
+        1.2771308579697447,
+        1.7153093673235214
+      ],
+      "valid_draws": 10000
+    },
+    "can_stable_dd": {
+      "n": 60,
+      "parents": 12,
+      "points": 124.46603125779806,
+      "mean": 2.0744338542966343,
+      "ci95": [
+        2.004771896259825,
+        2.1514629793752578
+      ],
+      "valid_draws": 10000
+    },
+    "can_flash": {
+      "n": 60,
+      "parents": 12,
+      "points": 0.022710839434271102,
+      "mean": 0.00037851399057118505,
+      "ci95": [
+        0.00026247087928398785,
+        0.0005008415701878208
+      ],
+      "valid_draws": 10000
+    },
+    "box_delta_rgb_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 415.917073126799,
+      "mean": 6.931951218779983,
+      "ci95": [
+        3.819278318113756,
+        10.224825178564522
+      ],
+      "valid_draws": 10000
+    },
+    "box_delta_chroma_mae": {
+      "n": 60,
+      "parents": 12,
+      "points": 158.31342225553243,
+      "mean": 2.638557037592207,
+      "ci95": [
+        1.6985967614501087,
+        3.6493993677730874
+      ],
+      "valid_draws": 10000
+    },
+    "box_stable_dd": {
+      "n": 60,
+      "parents": 12,
+      "points": 236.02383624889228,
+      "mean": 3.9337306041482045,
+      "ci95": [
+        3.56413143878738,
+        4.344579125659352
+      ],
+      "valid_draws": 10000
+    },
+    "box_flash": {
+      "n": 60,
+      "parents": 12,
+      "points": 0.28144399676522663,
+      "mean": 0.004690733279420444,
+      "ci95": [
+        0.0029206185982364585,
+        0.006708372490540824
+      ],
+      "valid_draws": 10000
+    },
+    "pooled_psnr_db": 22.686039467192202,
+    "pooled_psnr_ci95": [
+      21.780713922272398,
+      23.705310394750345
+    ],
+    "clips": 60,
+    "support": {
+      "moving_pixels": 18858068,
+      "moving_edges": 4366907,
+      "moving_missed": 443698,
+      "arm_pixels": 11340482,
+      "arm_edges": 2810150,
+      "arm_missed": 168513,
+      "grip_pixels": 5677395,
+      "grip_edges": 1853312,
+      "grip_missed": 313706,
+      "can_pixels": 2032441,
+      "can_edges": 76441,
+      "can_missed": 10233,
+      "box_pixels": 596044,
+      "box_edges": 79655,
+      "box_missed": 13093,
+      "grip_quiet_pixels": 954986,
+      "grip_flash_pixels": 33751,
+      "can_quiet_pixels": 1041487,
+      "can_flash_pixels": 344,
+      "box_quiet_pixels": 166946,
+      "box_flash_pixels": 742
+    }
+  },
+  "intensity": "Rounded RGB [0,255], same frame subset and vae_eval15.quality as VAE active clips.",
+  "aggregation": "Unweighted clip means except pooled PSNR via mean MSE. Empty masks and undefined values omitted; n in each metric. Zero MSE produces undefined finite PSNR.",
+  "regions": "Truth mask dilated by one pixel. Missing edge means truth luma gradient >=30 with predicted 3x3 maximum <15. Rates are fractions.",
+  "delta": "Mean absolute difference of adjacent RGB errors on the later frame's region. Chroma uses R-G and B-G errors. Both include effects of trajectory offsets.",
+  "quiet": "3x3 neighborhood entirely in the same true object for three samples and both truth luma changes <5. No initial frame in any triplet.",
+  "stable_dd": "Mean absolute second difference of prediction minus truth luminance on quiet triplets.",
+  "flash": "Fraction of quiet triplets with opposite luma error increments both >=10 in magnitude. This is a 10 Hz proxy, not a perceptual judgment."
+}

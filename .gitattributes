@@ -1,0 +1,9 @@
+* -text
+*.py diff=python
+*.pt binary
+*.npz binary
+*.webp binary
+*.png binary
+*.gif binary
+results/** -text
+benchmark/** -text

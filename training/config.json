@@ -1,0 +1,81 @@
+{
+  "53019": {
+    "tag": "fm15-act02",
+    "stage": "action",
+    "steps": 4000,
+    "batch": 24,
+    "modes": [
+      "full",
+      "none"
+    ]
+  },
+  "53020": {
+    "tag": "fm15-vae01",
+    "stage": "vae",
+    "steps": 4800,
+    "batch": 12
+  },
+  "53021": {
+    "tag": "fm15-flow01",
+    "stage": "flow",
+    "mode": "full",
+    "vae": 53020,
+    "action": 53019,
+    "steps": 6000,
+    "batch": 12,
+    "clip": 6,
+    "seed": 17,
+    "width": 160,
+    "layers": 4,
+    "hashes": [
+      "a45d6809e3be111966fc9c61cb08dcf9adfe1ebf1fcd1300025d6b9a4fffd033",
+      "7216f7c284af841b099acfcc0295c6375226cdd66dd7762e7806555710962849"
+    ]
+  },
+  "53022": {
+    "tag": "fm15-detail01",
+    "stage": "detail",
+    "vae": 53020,
+    "sha256": "a45d6809e3be111966fc9c61cb08dcf9adfe1ebf1fcd1300025d6b9a4fffd033",
+    "seed": 17,
+    "steps": 2200,
+    "batch": 12
+  },
+  "53023": {
+    "tag": "fm15-none01",
+    "stage": "flow",
+    "mode": "none",
+    "vae": 53020,
+    "action": 53019,
+    "steps": 6000,
+    "batch": 12,
+    "clip": 6,
+    "seed": 17,
+    "width": 160,
+    "layers": 4,
+    "hashes": [
+      "a45d6809e3be111966fc9c61cb08dcf9adfe1ebf1fcd1300025d6b9a4fffd033",
+      "752194f6e79a6147c16f40581483c81863a779a4d77436c95c3b945af7ce559c"
+    ]
+  },
+  "53024": {
+    "tag": "fm16-decode01",
+    "stage": "detail16",
+    "seed": 17,
+    "rollout_seed": 2718,
+    "steps": 3600,
+    "batch": 32,
+    "lr": 0.00024,
+    "clear": 16,
+    "edge": 0.35,
+    "contrast": 0.76,
+    "oversample": 5,
+    "sha256": "a45d6809e3be111966fc9c61cb08dcf9adfe1ebf1fcd1300025d6b9a4fffd033",
+    "weights": {
+      "53019/full/action.pt": "7216f7c284af841b099acfcc0295c6375226cdd66dd7762e7806555710962849",
+      "53020/vae.pt": "a45d6809e3be111966fc9c61cb08dcf9adfe1ebf1fcd1300025d6b9a4fffd033",
+      "53021/flow.pt": "4bbcdfeab00d6b2f01e3cb1675d35ae941c07f62a5331ae16e0dd5a0d9bec59f",
+      "53022/vae.pt": "d242901bf24c3005b49866be427daa6484db42baca35e64510f7f104791ef2d2"
+    }
+  }
+}

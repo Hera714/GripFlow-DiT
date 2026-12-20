@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>GripFlow-DiT · 抓取对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;color:#132f41}
+main{max-width:1110px;margin:auto;padding:24px 15px}header,.bar,.timeline,.strip,.group{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,.bar,.strip{justify-content:space-between}small{font:700 12px/1.4 Consolas,monospace;letter-spacing:1.5px;color:#067065}h1{font-size:clamp(20px,2.8vw,28px);margin:4px 0}header{margin-bottom:16px}
+aside,footer{color:#446071;font-size:13px}aside{text-align:right}section{background:white;border-radius:14px;overflow:hidden;border:1px solid #d6e3e4;box-shadow:0 5px 20px #152f4007}
+button,select{font:inherit;border-radius:7px;border:1px solid #bbccce;padding:6px 11px;background:#fff;color:#123643;cursor:pointer}
+button:hover,select:hover{border-color:#00877b}button[aria-pressed=true],#play{color:white;background:#076e64;border-color:#076e64;font-weight:600}
+.bar,.timeline{padding:12px 16px}.grid{display:grid;grid-template-columns:repeat(4,1fr);background:#d4dfe3;gap:1px}
+article{min-width:0;background:white;text-align:center}h2{font-size:14px;margin:0;padding:9px;background:#14334a;color:#fff}article:nth-child(n+3) h2{background:#00685e}
+canvas{width:100%;height:auto;vertical-align:top;image-rendering:pixelated;background:#102d38}
+.value{display:block;padding:8px 6px;font-size:12px;min-height:47px;line-height:1.65;color:#436171;font-variant-numeric:tabular-nums}
+.value b{font-size:15px;color:#122d41}.timeline input{flex:1;min-width:100px;accent-color:#076e64}.timeline{border-top:1px solid #dbe5e7}
+#counter{min-width:150px;font-variant-numeric:tabular-nums}#plot{height:119px;image-rendering:auto;background:white;cursor:crosshair}
+.strip{padding:8px 18px;color:#455b67;font-size:12px}.key b{margin-left:10px}footer{padding:12px 3px}#message{color:#9c5100}#note{padding:9px 15px;background:#e6f3ef;color:#1c534d}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}main{padding:10px 6px}.bar,.timeline{padding:8px}button,select{padding:5px 7px;font-size:12px}aside{text-align:left}.value{padding:4px 2px}h2{font-size:12px}}
+</style>
+<script src="catalog.js"></script></head>
+<body><main>
+<header><div><small>GRIPFLOW-DiT / v1.0.0</small><h1>回撤方向变了，第二次还能抓住蓝罐吗？</h1></div>
+<aside>固定首帧与采样种子 17<br>20 Hz · 192 步 · 9.60 秒</aside></header>
+<section>
+<div class="bar"><label>起点　<select id="scene" aria-label="场景"></select></label><div id="actions" class="group"></div></div>
+<div id="message" role="status"></div><div id="panels" class="grid"></div>
+<div class="timeline"><button id="play">▶ 播放</button><button id="prev" title="左方向键">−1 帧</button><button id="next" title="右方向键">+1 帧</button><input id="slider" type="range" min="0" max="192" value="146" aria-label="时间轴"><span id="counter"></span><select id="speed" aria-label="倍速"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>
+<div class="strip"><b>蓝罐中心高度 / mm</b><span class="key"><b style="color:#24486a">原动作</b><b style="color:#007868">所选动作</b>　实线为预测，虚线为仿真</span></div>
+<canvas id="plot" width="1800" height="220" aria-label="四条轨迹的蓝罐高度曲线"></canvas>
+<div id="note"></div>
+</section>
+<footer>四列同步显示同一物理时刻。前两列固定原动作，后两列可以切换。高度和事件概率来自模型的状态预测，画面由视频模型生成。仿真列显示实际标签。首帧没有预测值。<br>空格播放或暂停，← → 逐帧，数字 1–6 切换动作。点击曲线可跳转。数据已预计算，可离线使用。</footer>
+</main>
+<script>
+const $=k=>document.getElementById(k),scene=$('scene'),slider=$('slider'),speed=$('speed'),plot=$('plot');
+const names=['原动作','回撤 +Y','回撤 −Y','首次晚闭','第二次晚闭','静臂张爪'];
+const notes=['原动作下抓空，改为回撤 +Y 后把蓝罐抬起。','原动作抓住了蓝罐，改变回撤方向后两条分支都抓空。','仿真中回撤 +Y 后抓空，模型仍预测抬起。','仿真中回撤 −Y 后抬起蓝罐，模型漏掉这次抓取。'];
+const el=(tag,p,t)=>{let e=document.createElement(tag);p.append(e);if(t)e.textContent=t;return e};
+const cards=Array.from({length:4},(_,k)=>{let d=el('article',$('panels')),h=el('h2',d),c=el('canvas',d),v=el('div',d);c.width=c.height=128;v.className='value';return {h,ctx:c.getContext('2d'),v}});
+const buttons=names.map((t,j)=>{const b=el('button',$('actions'),t);b.onclick=()=>select(j);return b});
+let clips=[],sheets=[],ticket=0,frame=146,branch=1,running=false,ready=false,epoch=0,base=0;
+function halt(){running=false;$('play').textContent='▶ 播放'}
+function draw(t){
+ frame=Math.max(0,Math.min(192,Math.round(t)));slider.value=frame;$('counter').textContent=(frame/20).toFixed(2)+' 秒　'+frame+' / 192';
+ if(!ready)return;
+ cards.forEach(({ctx,v},i)=>{let r=clips[i];ctx.drawImage(sheets[i],128*(frame%14),128*Math.floor(frame/14),128,128,0,0,128,128);
+ const value=k=>i%2?(r[k][frame]?'是':'否'):(100*r[k][frame]).toFixed(1)+'%';
+ v.innerHTML=frame?'<b>'+r.z[frame]+' mm</b><br>抓取 '+value('grasp')+'　抬起 '+value('lift'):'共享首帧'});
+ const c=plot.getContext('2d'),x=i=>87+1684*i/192,y=v=>192-(v-450)*.68;
+ c.clearRect(0,0,1800,220);c.font='20px Segoe UI';c.fillStyle='#536c7c';
+ for(let h of [450,500,550,600,650,700]){c.fillText(h,24,y(h)+6);c.fillStyle='#e0e9ec';c.fillRect(85,y(h),1688,2);c.fillStyle='#536c7c'}
+ clips.forEach((r,k)=>{c.beginPath();c.lineWidth=k%2?3:5;c.setLineDash(k%2?[13,8]:[]);c.strokeStyle=['#2b5274','#758fad','#00816e','#d17722'][k];for(let i=1;i<=192;i++)c.lineTo(x(i),y(r.z[i]));c.stroke()});
+ c.setLineDash([]);c.fillStyle='#162c3a';c.fillRect(x(frame),7,3,197)
+}
+async function select(j){
+ halt();ready=false;let id=++ticket;branch=j;const s=SCENES[+scene.value];clips=[s.clips[0][0],s.clips[1][0],s.clips[0][j],s.clips[1][j]];
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===j));
+ $('message').textContent='载入画面…';$('note').textContent='案例说明　'+notes[+scene.value];
+ cards.forEach(({h,ctx,v},k)=>{h.textContent=(k<2?'原动作':names[j])+' · '+(k%2?'仿真':'预测');ctx.clearRect(0,0,128,128);v.textContent=''});
+ try{let imgs=await Promise.all(clips.map(r=>new Promise((ok,fail)=>{let img=new Image();img.onload=()=>ok(img);img.onerror=fail;img.src=r.url})));if(ticket!==id)return;sheets=imgs;ready=true;$('message').textContent='';draw(frame)}
+ catch(e){if(ticket===id)$('message').textContent='缺少演示文件，请将整个演示包解压后打开 index.html。'}
+}
+function loop(now){if(!running)return;draw(base+(now-epoch)*.02*(+speed.value));if(frame>=192)halt();else requestAnimationFrame(loop)}
+$('play').onclick=()=>{if(!ready)return;if(running){halt();return}if(frame===192)draw(0);base=frame;epoch=performance.now();running=true;$('play').textContent='暂停';requestAnimationFrame(loop)};
+function seek(t){halt();draw(t)}
+$('prev').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);
+slider.oninput=()=>seek(+slider.value);speed.onchange=()=>{epoch=performance.now();base=frame};
+plot.onclick=e=>seek((e.offsetX/plot.clientWidth*1800-87)/1684*192);
+if(typeof SCENES==='undefined')$('message').textContent='请将演示压缩包完整解压后再打开。';
+else{SCENES.forEach((s,i)=>el('option',scene,s.seed+' · '+s.title).value=i);scene.onchange=()=>select(SCENES[+scene.value].branch);scene.onchange()}
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;
+ if(e.code==='Space'){e.preventDefault();$('play').click()}if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(frame+(e.key==='ArrowLeft'?-1:1))}
+ if(/^[1-6]$/.test(e.key))select(+e.key-1)});
+</script></body></html>

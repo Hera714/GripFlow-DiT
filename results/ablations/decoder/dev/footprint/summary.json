@@ -1,0 +1,1030 @@
+{
+  "window": "lifting",
+  "parents": 12,
+  "active": 60,
+  "gt_lift": 7,
+  "window_ticks": 153,
+  "no_window": 0,
+  "occluded": 0,
+  "main": {
+    "clips": 7,
+    "parents": 6,
+    "frames": 123,
+    "pixels": 35067,
+    "alpha": {
+      "n": 7,
+      "parents": 6,
+      "points": 4.296783462154045,
+      "mean": 0.6138262088791493,
+      "ci95": [
+        0.33361872116264313,
+        0.8168097583044877
+      ],
+      "valid_draws": 9999
+    },
+    "alpha_clipped": {
+      "n": 7,
+      "parents": 6,
+      "points": 4.296783462154045,
+      "mean": 0.6138262088791493,
+      "ci95": [
+        0.33361872116264313,
+        0.8168097583044877
+      ],
+      "valid_draws": 9999
+    },
+    "texture_alpha": {
+      "n": 7,
+      "parents": 6,
+      "points": 4.134339857956906,
+      "mean": 0.5906199797081294,
+      "ci95": [
+        0.3119852607964446,
+        0.790092280886141
+      ],
+      "valid_draws": 9999
+    },
+    "rgb_mae": {
+      "n": 7,
+      "parents": 6,
+      "points": 87.58098082759943,
+      "mean": 12.511568689657063,
+      "ci95": [
+        6.906528130481853,
+        16.543569633009934
+      ],
+      "valid_draws": 9999
+    }
+  },
+  "correct_lift": {
+    "clips": 3,
+    "parents": 3,
+    "frames": 52,
+    "pixels": 14402,
+    "alpha": {
+      "n": 3,
+      "parents": 3,
+      "points": 1.0711517120842236,
+      "mean": 0.35705057069474117,
+      "ci95": [
+        0.19638987336756097,
+        0.649963116907331
+      ],
+      "valid_draws": 9671
+    },
+    "alpha_clipped": {
+      "n": 3,
+      "parents": 3,
+      "points": 1.0711517120842236,
+      "mean": 0.35705057069474117,
+      "ci95": [
+        0.19638987336756097,
+        0.649963116907331
+      ],
+      "valid_draws": 9671
+    },
+    "texture_alpha": {
+      "n": 3,
+      "parents": 3,
+      "points": 1.0309245929226565,
+      "mean": 0.34364153097421885,
+      "ci95": [
+        0.19094501113604345,
+        0.6396222468036827
+      ],
+      "valid_draws": 9671
+    },
+    "rgb_mae": {
+      "n": 3,
+      "parents": 3,
+      "points": 22.061220467435902,
+      "mean": 7.353740155811967,
+      "ci95": [
+        4.160895563899318,
+        13.052311435523112
+      ],
+      "valid_draws": 9671
+    }
+  },
+  "missed_lift": {
+    "clips": 4,
+    "parents": 3,
+    "frames": 71,
+    "pixels": 20665,
+    "alpha": {
+      "n": 4,
+      "parents": 3,
+      "points": 3.2256317500698213,
+      "mean": 0.8064079375174553,
+      "ci95": [
+        0.6083558337592018,
+        0.8957797504255944
+      ],
+      "valid_draws": 9687
+    },
+    "alpha_clipped": {
+      "n": 4,
+      "parents": 3,
+      "points": 3.2256317500698213,
+      "mean": 0.8064079375174553,
+      "ci95": [
+        0.6083558337592018,
+        0.8957797504255944
+      ],
+      "valid_draws": 9687
+    },
+    "texture_alpha": {
+      "n": 4,
+      "parents": 3,
+      "points": 3.1034152650342492,
+      "mean": 0.7758538162585623,
+      "ci95": [
+        0.5826683882933678,
+        0.8717126324983028
+      ],
+      "valid_draws": 9687
+    },
+    "rgb_mae": {
+      "n": 4,
+      "parents": 3,
+      "points": 65.51976036016354,
+      "mean": 16.379940090040886,
+      "ci95": [
+        12.397793263646923,
+        18.29805398618958
+      ],
+      "valid_draws": 9687
+    }
+  },
+  "negative_controls": {
+    "no_lift_clips": 53,
+    "no_lift_clear_ticks": 27,
+    "no_lift_scored_ticks": 0,
+    "static_clips": 12,
+    "static_scored_ticks": 0
+  },
+  "image_controls": {
+    "truth": {
+      "alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 9999
+      },
+      "rgb_mae": {
+        "n": 7,
+        "parents": 6,
+        "points": 0.0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 9999
+      }
+    },
+    "half": {
+      "alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 3.5,
+        "mean": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "valid_draws": 9999
+      },
+      "rgb_mae": {
+        "n": 7,
+        "parents": 6,
+        "points": 67.90289444730482,
+        "mean": 9.700413492472117,
+        "ci95": [
+          9.591663472128134,
+          9.802069307083855
+        ],
+        "valid_draws": 9999
+      }
+    },
+    "copy": {
+      "alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 7.0,
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 9999
+      },
+      "rgb_mae": {
+        "n": 7,
+        "parents": 6,
+        "points": 135.80578889460963,
+        "mean": 19.400826984944235,
+        "ci95": [
+          19.18332694425627,
+          19.60413861416771
+        ],
+        "valid_draws": 9999
+      }
+    }
+  },
+  "split": "dev",
+  "protocol": {
+    "version": "ghost16-1",
+    "branches": "Active branches 0..4. Static branch 5 is a negative control.",
+    "ticks": [
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112,
+      114,
+      116,
+      118,
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      138,
+      140,
+      142,
+      144,
+      146,
+      148,
+      150,
+      152,
+      154,
+      156,
+      158,
+      160,
+      162,
+      164,
+      166,
+      168,
+      170,
+      172,
+      174,
+      176,
+      178,
+      180,
+      182,
+      184,
+      186,
+      188,
+      190,
+      192
+    ],
+    "roi": "Entire visible blue can at frame zero, mask label 1. Fixed throughout.",
+    "support": "GT lift = grasp AND can Z exceeds initial Z by >20 mm. All pixels of ROI dilated by one (3x3) must have GT mask 0, i.e. bare background at the original table location, throughout scoring. No predicted filters.",
+    "windows": {
+      "lifting": "Primary. True lift at the current tick.",
+      "post_lift": "From first true lift in physical steps 97..192 through the end, including the lifting, transport, release and landing.",
+      "released": "post_lift ticks with no current true grasp.",
+      "in_basket": "released ticks with true inside label. No stability requirement."
+    },
+    "alpha": "Per-frame least squares dot(pred-gt, initial-gt) / ||initial-gt||^2 on all ROI pixels and RGB channels. The primary alpha is signed and unclipped. 0 for perfect truth, 1 for unchanged frame. Not a pixel fraction.",
+    "alpha_clipped": "Mean of per-frame alpha clipped to [0,1].",
+    "texture_alpha": "Same as alpha after subtracting each residual's per-channel spatial mean within the ROI. Insensitive to uniform color bias.",
+    "rgb_mae": "Mean absolute RGB error per channel on the ROI, byte scale 0..255.",
+    "predicted_lift": "Additional subset only. Blue-can lift peak >=0.5 at physical steps 97..192 in event channel q[...,29], following GripFork. No requirement that its predicted onset match the true time.",
+    "aggregation": "Equal frames within a clip, equal clips within a metric. Resample all starting scenes jointly with their branches 10000 times, seed 17. Percentile 95% CI excludes draws with no eligible clips. parents.csv includes every scene, including no eligible clips.",
+    "limitation": "A missed motion can leave the actual predicted can in the ROI. The coefficient is a proxy for persistence, not proof of duplicate cans. A changed background or another misplaced object can bias it."
+  },
+  "post_lift": {
+    "window": "post_lift",
+    "parents": 12,
+    "active": 60,
+    "gt_lift": 7,
+    "window_ticks": 217,
+    "no_window": 0,
+    "occluded": 0,
+    "main": {
+      "clips": 7,
+      "parents": 6,
+      "frames": 187,
+      "pixels": 53321,
+      "alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.458582605382327,
+        "mean": 0.6369403721974753,
+        "ci95": [
+          0.34979545089539155,
+          0.8321014801256119
+        ],
+        "valid_draws": 9999
+      },
+      "alpha_clipped": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.458582605382327,
+        "mean": 0.6369403721974753,
+        "ci95": [
+          0.34979545089539155,
+          0.8321014801256119
+        ],
+        "valid_draws": 9999
+      },
+      "texture_alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.288485048556078,
+        "mean": 0.6126407212222968,
+        "ci95": [
+          0.327880210895883,
+          0.8080266485477928
+        ],
+        "valid_draws": 9999
+      },
+      "rgb_mae": {
+        "n": 7,
+        "parents": 6,
+        "points": 90.78197569019231,
+        "mean": 12.968853670027473,
+        "ci95": [
+          7.289549480532282,
+          16.960098582696762
+        ],
+        "valid_draws": 9999
+      }
+    },
+    "correct_lift": {
+      "clips": 3,
+      "parents": 3,
+      "frames": 78,
+      "pixels": 21606,
+      "alpha": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.1455174840627123,
+        "mean": 0.3818391613542374,
+        "ci95": [
+          0.20171693175671954,
+          0.7114556832823719
+        ],
+        "valid_draws": 9671
+      },
+      "alpha_clipped": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.1455174840627123,
+        "mean": 0.3818391613542374,
+        "ci95": [
+          0.20171693175671954,
+          0.7114556832823719
+        ],
+        "valid_draws": 9671
+      },
+      "texture_alpha": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.1047795211196134,
+        "mean": 0.3682598403732045,
+        "ci95": [
+          0.19329449816342487,
+          0.7061031139613045
+        ],
+        "valid_draws": 9671
+      },
+      "rgb_mae": {
+        "n": 3,
+        "parents": 3,
+        "points": 23.49848753462203,
+        "mean": 7.832829178207343,
+        "ci95": [
+          4.263229678123295,
+          14.247192588433466
+        ],
+        "valid_draws": 9671
+      }
+    },
+    "missed_lift": {
+      "clips": 4,
+      "parents": 3,
+      "frames": 109,
+      "pixels": 31715,
+      "alpha": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.313065121319615,
+        "mean": 0.8282662803299038,
+        "ci95": [
+          0.7021471965107032,
+          0.8962595783429399
+        ],
+        "valid_draws": 9687
+      },
+      "alpha_clipped": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.313065121319615,
+        "mean": 0.8282662803299038,
+        "ci95": [
+          0.7021471965107032,
+          0.8962595783429399
+        ],
+        "valid_draws": 9687
+      },
+      "texture_alpha": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.1837055274364645,
+        "mean": 0.7959263818591161,
+        "ci95": [
+          0.6712204195844084,
+          0.8722312773791165
+        ],
+        "valid_draws": 9687
+      },
+      "rgb_mae": {
+        "n": 4,
+        "parents": 3,
+        "points": 67.28348815557028,
+        "mean": 16.82087203889257,
+        "ci95": [
+          14.267711962833914,
+          18.316551579828413
+        ],
+        "valid_draws": 9687
+      }
+    },
+    "negative_controls": {
+      "no_lift_clips": 53,
+      "no_lift_clear_ticks": 27,
+      "no_lift_scored_ticks": 0,
+      "static_clips": 12,
+      "static_scored_ticks": 0
+    },
+    "image_controls": {
+      "truth": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        }
+      },
+      "half": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 3.5,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 67.90289444730482,
+          "mean": 9.700413492472117,
+          "ci95": [
+            9.591663472128133,
+            9.802069307083855
+          ],
+          "valid_draws": 9999
+        }
+      },
+      "copy": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 7.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 135.80578889460963,
+          "mean": 19.400826984944235,
+          "ci95": [
+            19.183326944256265,
+            19.60413861416771
+          ],
+          "valid_draws": 9999
+        }
+      }
+    }
+  },
+  "released": {
+    "window": "released",
+    "parents": 12,
+    "active": 60,
+    "gt_lift": 7,
+    "window_ticks": 64,
+    "no_window": 0,
+    "occluded": 0,
+    "main": {
+      "clips": 7,
+      "parents": 6,
+      "frames": 64,
+      "pixels": 18254,
+      "alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.760080047541508,
+        "mean": 0.6800114353630725,
+        "ci95": [
+          0.3845087155818642,
+          0.8732546066190292
+        ],
+        "valid_draws": 9999
+      },
+      "alpha_clipped": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.760080047541508,
+        "mean": 0.6800114353630725,
+        "ci95": [
+          0.3845087155818642,
+          0.8732546066190292
+        ],
+        "valid_draws": 9999
+      },
+      "texture_alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.575463067462672,
+        "mean": 0.653637581066096,
+        "ci95": [
+          0.3609575304972209,
+          0.848101476141568
+        ],
+        "valid_draws": 9999
+      },
+      "rgb_mae": {
+        "n": 7,
+        "parents": 6,
+        "points": 96.74381542318939,
+        "mean": 13.820545060455627,
+        "ci95": [
+          7.891770351876864,
+          17.711212369322812
+        ],
+        "valid_draws": 9999
+      }
+    },
+    "correct_lift": {
+      "clips": 3,
+      "parents": 3,
+      "frames": 26,
+      "pixels": 7204,
+      "alpha": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.2887111620716847,
+        "mean": 0.42957038735722824,
+        "ci95": [
+          0.21177915315846352,
+          0.827608308657449
+        ],
+        "valid_draws": 9671
+      },
+      "alpha_clipped": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.2887111620716847,
+        "mean": 0.42957038735722824,
+        "ci95": [
+          0.21177915315846352,
+          0.827608308657449
+        ],
+        "valid_draws": 9671
+      },
+      "texture_alpha": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.2460977038848493,
+        "mean": 0.41536590129494977,
+        "ci95": [
+          0.19773241810403427,
+          0.8316780852590349
+        ],
+        "valid_draws": 9671
+      },
+      "rgb_mae": {
+        "n": 3,
+        "parents": 3,
+        "points": 26.26389958932564,
+        "mean": 8.75463319644188,
+        "ci95": [
+          4.456527449435251,
+          16.50419032170857
+        ],
+        "valid_draws": 9671
+      }
+    },
+    "missed_lift": {
+      "clips": 4,
+      "parents": 3,
+      "frames": 38,
+      "pixels": 11050,
+      "alpha": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.471368885469823,
+        "mean": 0.8678422213674557,
+        "ci95": [
+          0.8059587676511552,
+          0.8972192341776309
+        ],
+        "valid_draws": 9687
+      },
+      "alpha_clipped": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.471368885469823,
+        "mean": 0.8678422213674557,
+        "ci95": [
+          0.8059587676511552,
+          0.8972192341776309
+        ],
+        "valid_draws": 9687
+      },
+      "texture_alpha": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.3293653635778226,
+        "mean": 0.8323413408944557,
+        "ci95": [
+          0.7522141533880525,
+          0.8732685671407444
+        ],
+        "valid_draws": 9687
+      },
+      "rgb_mae": {
+        "n": 4,
+        "parents": 3,
+        "points": 70.47991583386374,
+        "mean": 17.619978958465936,
+        "ci95": [
+          16.139256678281072,
+          18.35354676710609
+        ],
+        "valid_draws": 9687
+      }
+    },
+    "negative_controls": {
+      "no_lift_clips": 53,
+      "no_lift_clear_ticks": 27,
+      "no_lift_scored_ticks": 0,
+      "static_clips": 12,
+      "static_scored_ticks": 0
+    },
+    "image_controls": {
+      "truth": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        }
+      },
+      "half": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 3.5,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 67.90289444730482,
+          "mean": 9.700413492472117,
+          "ci95": [
+            9.591663472128133,
+            9.802069307083855
+          ],
+          "valid_draws": 9999
+        }
+      },
+      "copy": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 7.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 135.80578889460963,
+          "mean": 19.400826984944235,
+          "ci95": [
+            19.183326944256265,
+            19.60413861416771
+          ],
+          "valid_draws": 9999
+        }
+      }
+    }
+  },
+  "in_basket": {
+    "window": "in_basket",
+    "parents": 12,
+    "active": 60,
+    "gt_lift": 7,
+    "window_ticks": 53,
+    "no_window": 0,
+    "occluded": 0,
+    "main": {
+      "clips": 7,
+      "parents": 6,
+      "frames": 53,
+      "pixels": 15128,
+      "alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.754976846266674,
+        "mean": 0.6792824066095248,
+        "ci95": [
+          0.3872416626797731,
+          0.8714379106721869
+        ],
+        "valid_draws": 9999
+      },
+      "alpha_clipped": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.754976846266674,
+        "mean": 0.6792824066095248,
+        "ci95": [
+          0.3872416626797731,
+          0.8714379106721869
+        ],
+        "valid_draws": 9999
+      },
+      "texture_alpha": {
+        "n": 7,
+        "parents": 6,
+        "points": 4.57868975361528,
+        "mean": 0.6540985362307543,
+        "ci95": [
+          0.36345436612685067,
+          0.8480341970534934
+        ],
+        "valid_draws": 9999
+      },
+      "rgb_mae": {
+        "n": 7,
+        "parents": 6,
+        "points": 96.67593638106482,
+        "mean": 13.81084805443783,
+        "ci95": [
+          7.941909055164606,
+          17.682791149798483
+        ],
+        "valid_draws": 9999
+      }
+    },
+    "correct_lift": {
+      "clips": 3,
+      "parents": 3,
+      "frames": 21,
+      "pixels": 5816,
+      "alpha": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.2955771680906394,
+        "mean": 0.43185905603021313,
+        "ci95": [
+          0.21528206331161995,
+          0.8269056221505664
+        ],
+        "valid_draws": 9671
+      },
+      "alpha_clipped": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.2955771680906394,
+        "mean": 0.43185905603021313,
+        "ci95": [
+          0.21528206331161995,
+          0.8269056221505664
+        ],
+        "valid_draws": 9671
+      },
+      "texture_alpha": {
+        "n": 3,
+        "parents": 3,
+        "points": 1.2536816290416908,
+        "mean": 0.41789387634723024,
+        "ci95": [
+          0.20013583546571187,
+          0.8326046792156336
+        ],
+        "valid_draws": 9671
+      },
+      "rgb_mae": {
+        "n": 3,
+        "parents": 3,
+        "points": 26.394706927729132,
+        "mean": 8.798235642576378,
+        "ci95": [
+          4.530901722391084,
+          16.490875912408757
+        ],
+        "valid_draws": 9671
+      }
+    },
+    "missed_lift": {
+      "clips": 4,
+      "parents": 3,
+      "frames": 32,
+      "pixels": 9312,
+      "alpha": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.459399678176034,
+        "mean": 0.8648499195440085,
+        "ci95": [
+          0.8005536576378524,
+          0.8967119799591041
+        ],
+        "valid_draws": 9687
+      },
+      "alpha_clipped": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.459399678176034,
+        "mean": 0.8648499195440085,
+        "ci95": [
+          0.8005536576378524,
+          0.8967119799591041
+        ],
+        "valid_draws": 9687
+      },
+      "texture_alpha": {
+        "n": 4,
+        "parents": 3,
+        "points": 3.325008124573589,
+        "mean": 0.8312520311433973,
+        "ci95": [
+          0.7495375436286136,
+          0.8736292929003677
+        ],
+        "valid_draws": 9687
+      },
+      "rgb_mae": {
+        "n": 4,
+        "parents": 3,
+        "points": 70.2812294533357,
+        "mean": 17.570307363333924,
+        "ci95": [
+          16.040940766550523,
+          18.35388418079096
+        ],
+        "valid_draws": 9687
+      }
+    },
+    "negative_controls": {
+      "no_lift_clips": 53,
+      "no_lift_clear_ticks": 27,
+      "no_lift_scored_ticks": 0,
+      "static_clips": 12,
+      "static_scored_ticks": 0
+    },
+    "image_controls": {
+      "truth": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        }
+      },
+      "half": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 3.5,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 67.90289444730482,
+          "mean": 9.700413492472117,
+          "ci95": [
+            9.591663472128133,
+            9.802069307083855
+          ],
+          "valid_draws": 9999
+        }
+      },
+      "copy": {
+        "alpha": {
+          "n": 7,
+          "parents": 6,
+          "points": 7.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9999
+        },
+        "rgb_mae": {
+          "n": 7,
+          "parents": 6,
+          "points": 135.80578889460963,
+          "mean": 19.400826984944235,
+          "ci95": [
+            19.183326944256265,
+            19.60413861416771
+          ],
+          "valid_draws": 9999
+        }
+      }
+    }
+  }
+}

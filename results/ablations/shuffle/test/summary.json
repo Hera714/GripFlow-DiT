@@ -1,0 +1,3144 @@
+{
+  "sources": 24,
+  "branches": 144,
+  "draws": 10000,
+  "seed": 17,
+  "pairs": {
+    "return": {
+      "all": {
+        "total": 48,
+        "changed": 17,
+        "gained": 15,
+        "lost": 2,
+        "exact": {
+          "n": 48,
+          "parents": 24,
+          "points": 31.0,
+          "mean": 0.6458333333333334,
+          "ci95": [
+            0.5416666666666666,
+            0.75
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 48,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 48,
+          "parents": 24,
+          "points": 48.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 48,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 18,
+        "below": 30,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 36,
+          "parents": 17,
+          "points": 18.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 18,
+          "parents": 17,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 18,
+          "parents": 17,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "changed": {
+        "total": 17,
+        "changed": 17,
+        "gained": 15,
+        "lost": 2,
+        "exact": {
+          "n": 17,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 17,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 17,
+          "parents": 16,
+          "points": 17.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 17,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 17,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 34,
+          "parents": 16,
+          "points": 17.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 17,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 17,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "same": {
+        "total": 31,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 31,
+          "parents": 23,
+          "points": 31.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 31,
+          "parents": 23,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 31,
+          "parents": 23,
+          "points": 31.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 31,
+          "parents": 23,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 1,
+        "below": 30,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6451
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6451
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6451
+        }
+      },
+      "lost": {
+        "total": 2,
+        "changed": 2,
+        "gained": 0,
+        "lost": 2,
+        "exact": {
+          "n": 2,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "false_change": {
+          "n": 2,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "invariant": {
+          "n": 2,
+          "parents": 1,
+          "points": 2.0,
+          "mean": 1.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "reversed": {
+          "n": 2,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "eligible": 2,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 4,
+          "parents": 1,
+          "points": 2.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "both": {
+          "n": 2,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "joint": {
+          "n": 2,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        }
+      },
+      "gained": {
+        "total": 15,
+        "changed": 15,
+        "gained": 15,
+        "lost": 0,
+        "exact": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 15,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 15,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 30,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "plus": {
+      "all": {
+        "total": 24,
+        "changed": 8,
+        "gained": 7,
+        "lost": 1,
+        "exact": {
+          "n": 24,
+          "parents": 24,
+          "points": 16.0,
+          "mean": 0.6666666666666666,
+          "ci95": [
+            0.4583333333333333,
+            0.8333333333333334
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 24,
+          "parents": 24,
+          "points": 24.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 9,
+        "below": 15,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 18,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9999
+        },
+        "both": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "joint": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        }
+      },
+      "changed": {
+        "total": 8,
+        "changed": 8,
+        "gained": 7,
+        "lost": 1,
+        "exact": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "false_change": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "invariant": {
+          "n": 8,
+          "parents": 8,
+          "points": 8.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9997
+        },
+        "reversed": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "eligible": 8,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 16,
+          "parents": 8,
+          "points": 8.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9997
+        },
+        "both": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "joint": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        }
+      },
+      "same": {
+        "total": 16,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 16,
+          "parents": 16,
+          "points": 16.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 16,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 16,
+          "parents": 16,
+          "points": 16.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 16,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 1,
+        "below": 15,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6451
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6451
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6451
+        }
+      },
+      "lost": {
+        "total": 1,
+        "changed": 1,
+        "gained": 0,
+        "lost": 1,
+        "exact": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "false_change": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "invariant": {
+          "n": 1,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 1.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "reversed": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "eligible": 1,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        }
+      },
+      "gained": {
+        "total": 7,
+        "changed": 7,
+        "gained": 7,
+        "lost": 0,
+        "exact": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "false_change": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "invariant": {
+          "n": 7,
+          "parents": 7,
+          "points": 7.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9997
+        },
+        "reversed": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "eligible": 7,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 14,
+          "parents": 7,
+          "points": 7.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9997
+        },
+        "both": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "joint": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        }
+      }
+    },
+    "minus": {
+      "all": {
+        "total": 24,
+        "changed": 9,
+        "gained": 8,
+        "lost": 1,
+        "exact": {
+          "n": 24,
+          "parents": 24,
+          "points": 15.0,
+          "mean": 0.625,
+          "ci95": [
+            0.4166666666666667,
+            0.7916666666666666
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 24,
+          "parents": 24,
+          "points": 24.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 9,
+        "below": 15,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 18,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "changed": {
+        "total": 9,
+        "changed": 9,
+        "gained": 8,
+        "lost": 1,
+        "exact": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 9,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 9,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 18,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "same": {
+        "total": 15,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 15,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 15,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 0,
+        "below": 15,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "lost": {
+        "total": 1,
+        "changed": 1,
+        "gained": 0,
+        "lost": 1,
+        "exact": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "false_change": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "invariant": {
+          "n": 1,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 1.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "reversed": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "eligible": 1,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        }
+      },
+      "gained": {
+        "total": 8,
+        "changed": 8,
+        "gained": 8,
+        "lost": 0,
+        "exact": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "false_change": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "invariant": {
+          "n": 8,
+          "parents": 8,
+          "points": 8.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9999
+        },
+        "reversed": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "eligible": 8,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 16,
+          "parents": 8,
+          "points": 8.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9999
+        },
+        "both": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "joint": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        }
+      }
+    },
+    "opposite": {
+      "all": {
+        "total": 24,
+        "changed": 15,
+        "gained": 8,
+        "lost": 7,
+        "exact": {
+          "n": 24,
+          "parents": 24,
+          "points": 9.0,
+          "mean": 0.375,
+          "ci95": [
+            0.20833333333333334,
+            0.5833333333333334
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 24,
+          "parents": 24,
+          "points": 24.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 16,
+        "below": 8,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 32,
+          "parents": 16,
+          "points": 16.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 16,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 16,
+          "parents": 16,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "changed": {
+        "total": 15,
+        "changed": 15,
+        "gained": 8,
+        "lost": 7,
+        "exact": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 15,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 15,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 30,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "same": {
+        "total": 9,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 9,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 9,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 1,
+        "below": 8,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6451
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6451
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6451
+        }
+      },
+      "lost": {
+        "total": 7,
+        "changed": 7,
+        "gained": 0,
+        "lost": 7,
+        "exact": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "false_change": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "invariant": {
+          "n": 7,
+          "parents": 7,
+          "points": 7.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9997
+        },
+        "reversed": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "eligible": 7,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 14,
+          "parents": 7,
+          "points": 7.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9997
+        },
+        "both": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        },
+        "joint": {
+          "n": 7,
+          "parents": 7,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9997
+        }
+      },
+      "gained": {
+        "total": 8,
+        "changed": 8,
+        "gained": 8,
+        "lost": 0,
+        "exact": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "false_change": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "invariant": {
+          "n": 8,
+          "parents": 8,
+          "points": 8.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 9999
+        },
+        "reversed": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "eligible": 8,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 16,
+          "parents": 8,
+          "points": 8.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 9999
+        },
+        "both": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        },
+        "joint": {
+          "n": 8,
+          "parents": 8,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 9999
+        }
+      }
+    },
+    "first_late": {
+      "all": {
+        "total": 24,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 24,
+          "parents": 24,
+          "points": 23.0,
+          "mean": 0.9583333333333334,
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 24,
+          "parents": 24,
+          "points": 24.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 0,
+        "below": 24,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "changed": {
+        "total": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "false_change": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "invariant": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "reversed": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "eligible": 0,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "same": {
+        "total": 24,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 24,
+          "parents": 24,
+          "points": 23.0,
+          "mean": 0.9583333333333334,
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 24,
+          "parents": 24,
+          "points": 24.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 0,
+        "below": 24,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "lost": {
+        "total": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "false_change": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "invariant": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "reversed": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "eligible": 0,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "gained": {
+        "total": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "false_change": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "invariant": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "reversed": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "eligible": 0,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      }
+    },
+    "second_late": {
+      "all": {
+        "total": 24,
+        "changed": 1,
+        "gained": 0,
+        "lost": 1,
+        "exact": {
+          "n": 24,
+          "parents": 24,
+          "points": 23.0,
+          "mean": 0.9583333333333334,
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 24,
+          "parents": 24,
+          "points": 24.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 1,
+        "below": 23,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        }
+      },
+      "changed": {
+        "total": 1,
+        "changed": 1,
+        "gained": 0,
+        "lost": 1,
+        "exact": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "false_change": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "invariant": {
+          "n": 1,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 1.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "reversed": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "eligible": 1,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        }
+      },
+      "same": {
+        "total": 23,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 23,
+          "parents": 23,
+          "points": 23.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 23,
+          "parents": 23,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 23,
+          "parents": 23,
+          "points": 23.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 23,
+          "parents": 23,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 0,
+        "below": 23,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "lost": {
+        "total": 1,
+        "changed": 1,
+        "gained": 0,
+        "lost": 1,
+        "exact": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "false_change": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "invariant": {
+          "n": 1,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 1.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "reversed": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "eligible": 1,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 2,
+          "parents": 1,
+          "points": 1.0,
+          "mean": 0.5,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "both": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        },
+        "joint": {
+          "n": 1,
+          "parents": 1,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": null,
+          "valid_draws": 6403
+        }
+      },
+      "gained": {
+        "total": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "false_change": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "invariant": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "reversed": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "eligible": 0,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      }
+    },
+    "box_late": {
+      "all": {
+        "total": 24,
+        "changed": 9,
+        "gained": 0,
+        "lost": 9,
+        "exact": {
+          "n": 24,
+          "parents": 24,
+          "points": 15.0,
+          "mean": 0.625,
+          "ci95": [
+            0.4166666666666667,
+            0.8333333333333334
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 24,
+          "parents": 24,
+          "points": 24.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 24,
+          "parents": 24,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 9,
+        "below": 14,
+        "missing": 1,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 18,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "changed": {
+        "total": 9,
+        "changed": 9,
+        "gained": 0,
+        "lost": 9,
+        "exact": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 9,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 9,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 18,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "same": {
+        "total": 15,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 15,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 15,
+          "parents": 15,
+          "points": 15.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 15,
+          "parents": 15,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 0,
+        "below": 14,
+        "missing": 1,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "lost": {
+        "total": 9,
+        "changed": 9,
+        "gained": 0,
+        "lost": 9,
+        "exact": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "false_change": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "invariant": {
+          "n": 9,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 10000
+        },
+        "reversed": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "eligible": 9,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 18,
+          "parents": 9,
+          "points": 9.0,
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "valid_draws": 10000
+        },
+        "both": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        },
+        "joint": {
+          "n": 9,
+          "parents": 9,
+          "points": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "gained": {
+        "total": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "exact": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "false_change": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "invariant": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "reversed": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "eligible": 0,
+        "below": 0,
+        "missing": 0,
+        "failed": 0,
+        "ties": 0,
+        "accuracy": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "both": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        },
+        "joint": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      }
+    }
+  },
+  "events": {
+    "can": {
+      "contact": {
+        "n": 120,
+        "tp": 3,
+        "fp": 0,
+        "fn": 105,
+        "tn": 12,
+        "onset_mae_ms": {
+          "n": 3,
+          "parents": 1,
+          "points": 14550.0,
+          "mean": 4850.0,
+          "ci95": null,
+          "valid_draws": 6451
+        }
+      },
+      "grasp": {
+        "n": 120,
+        "tp": 0,
+        "fp": 3,
+        "fn": 17,
+        "tn": 100,
+        "onset_mae_ms": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "lift": {
+        "n": 120,
+        "tp": 0,
+        "fp": 3,
+        "fn": 17,
+        "tn": 100,
+        "onset_mae_ms": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "basket_contact": {
+        "n": 120,
+        "tp": 1,
+        "fp": 4,
+        "fn": 17,
+        "tn": 98,
+        "onset_mae_ms": {
+          "n": 1,
+          "parents": 1,
+          "points": 7050.0,
+          "mean": 7050.0,
+          "ci95": null,
+          "valid_draws": 6451
+        }
+      },
+      "inside": {
+        "n": 120,
+        "tp": 1,
+        "fp": 4,
+        "fn": 17,
+        "tn": 98,
+        "onset_mae_ms": {
+          "n": 1,
+          "parents": 1,
+          "points": 7250.0,
+          "mean": 7250.0,
+          "ci95": null,
+          "valid_draws": 6451
+        }
+      },
+      "stable": {
+        "n": 120,
+        "tp": 1,
+        "fp": 2,
+        "fn": 15,
+        "tn": 102,
+        "onset_mae_ms": {
+          "n": 1,
+          "parents": 1,
+          "points": 5100.0,
+          "mean": 5100.0,
+          "ci95": null,
+          "valid_draws": 6451
+        }
+      }
+    },
+    "box": {
+      "contact": {
+        "n": 120,
+        "tp": 0,
+        "fp": 0,
+        "fn": 99,
+        "tn": 21,
+        "onset_mae_ms": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "grasp": {
+        "n": 120,
+        "tp": 0,
+        "fp": 0,
+        "fn": 36,
+        "tn": 84,
+        "onset_mae_ms": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "lift": {
+        "n": 120,
+        "tp": 0,
+        "fp": 0,
+        "fn": 36,
+        "tn": 84,
+        "onset_mae_ms": {
+          "n": 0,
+          "parents": 0,
+          "points": 0.0,
+          "mean": null,
+          "ci95": null,
+          "valid_draws": 0
+        }
+      },
+      "basket_contact": {
+        "n": 120,
+        "tp": 7,
+        "fp": 1,
+        "fn": 29,
+        "tn": 83,
+        "onset_mae_ms": {
+          "n": 7,
+          "parents": 2,
+          "points": 27050.0,
+          "mean": 3864.285714285714,
+          "ci95": [
+            3650.0,
+            4025.0
+          ],
+          "valid_draws": 8740
+        }
+      },
+      "inside": {
+        "n": 120,
+        "tp": 7,
+        "fp": 1,
+        "fn": 29,
+        "tn": 83,
+        "onset_mae_ms": {
+          "n": 7,
+          "parents": 2,
+          "points": 26850.0,
+          "mean": 3835.714285714286,
+          "ci95": [
+            3650.0,
+            3975.0
+          ],
+          "valid_draws": 8740
+        }
+      },
+      "stable": {
+        "n": 120,
+        "tp": 7,
+        "fp": 1,
+        "fn": 29,
+        "tn": 83,
+        "onset_mae_ms": {
+          "n": 7,
+          "parents": 2,
+          "points": 29350.0,
+          "mean": 4192.857142857143,
+          "ci95": [
+            3966.6666666666665,
+            4362.5
+          ],
+          "valid_draws": 8740
+        }
+      }
+    }
+  },
+  "positions": {
+    "active": {
+      "hand_px": {
+        "n": 120,
+        "parents": 24,
+        "points": 2261.829864750188,
+        "mean": 18.848582206251567,
+        "ci95": [
+          18.53010752666721,
+          19.192638923212183
+        ],
+        "valid_draws": 10000
+      },
+      "hand_end_px": {
+        "n": 120,
+        "parents": 24,
+        "points": 2282.8849654466794,
+        "mean": 19.024041378722327,
+        "ci95": [
+          17.380461782697566,
+          20.681188725041704
+        ],
+        "valid_draws": 10000
+      },
+      "can_mm": {
+        "n": 120,
+        "parents": 24,
+        "points": 2183.202113836226,
+        "mean": 18.193350948635217,
+        "ci95": [
+          13.03276346013009,
+          24.862964257898934
+        ],
+        "valid_draws": 10000
+      },
+      "can_end_mm": {
+        "n": 120,
+        "parents": 24,
+        "points": 5932.387429731141,
+        "mean": 49.43656191442618,
+        "ci95": [
+          37.09848012878069,
+          61.75893922055186
+        ],
+        "valid_draws": 10000
+      },
+      "box_mm": {
+        "n": 120,
+        "parents": 24,
+        "points": 5813.273380684104,
+        "mean": 48.4439448390342,
+        "ci95": [
+          24.41141761636473,
+          72.74479167199624
+        ],
+        "valid_draws": 10000
+      },
+      "box_end_mm": {
+        "n": 120,
+        "parents": 24,
+        "points": 6717.407469696292,
+        "mean": 55.97839558080243,
+        "ci95": [
+          28.2691180389538,
+          84.17905689008309
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "static": {
+      "hand_px": {
+        "n": 24,
+        "parents": 24,
+        "points": 2.7381738635473343,
+        "mean": 0.1140905776478056,
+        "ci95": [
+          0.08770262579943791,
+          0.14488584475681357
+        ],
+        "valid_draws": 10000
+      },
+      "hand_end_px": {
+        "n": 24,
+        "parents": 24,
+        "points": 2.738166763160395,
+        "mean": 0.11409028179834979,
+        "ci95": [
+          0.08770224666149455,
+          0.1448855352431204
+        ],
+        "valid_draws": 10000
+      },
+      "can_mm": {
+        "n": 24,
+        "parents": 24,
+        "points": 23.06611282612952,
+        "mean": 0.9610880344220633,
+        "ci95": [
+          0.6719012595401195,
+          1.3733078607838913
+        ],
+        "valid_draws": 10000
+      },
+      "can_end_mm": {
+        "n": 24,
+        "parents": 24,
+        "points": 23.066131141387686,
+        "mean": 0.9610887975578203,
+        "ci95": [
+          0.6719023008758048,
+          1.3733081376159069
+        ],
+        "valid_draws": 10000
+      },
+      "box_mm": {
+        "n": 24,
+        "parents": 24,
+        "points": 35.50953783913752,
+        "mean": 1.47956407663073,
+        "ci95": [
+          1.1081454169649576,
+          1.8760618362620716
+        ],
+        "valid_draws": 10000
+      },
+      "box_end_mm": {
+        "n": 24,
+        "parents": 24,
+        "points": 35.509501210765876,
+        "mean": 1.479562550448578,
+        "ci95": [
+          1.1081438307496772,
+          1.8760595720875597
+        ],
+        "valid_draws": 10000
+      }
+    }
+  }
+}

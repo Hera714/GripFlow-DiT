@@ -1,0 +1,81 @@
+[
+  {
+    "name": "GripFlow-DiT-v1.0.0-training.zip",
+    "bytes": 284859370,
+    "sha256": "1f0f4e30073171795bc6a13be98c16c52cd3721065ab2ed6c61ef20c8672e34b",
+    "files": {
+      "p10-000-064.npz": "b73fb95e75a1636b78bd83c907d7284b6023628d13099b0b29af548a55883a6a",
+      "p14-000-064.npz": "3e3ef2b25e8dc17ba58de15f470fbf583ee6c05660557b742f7e50e659448785",
+      "batch_0.npz": "ae75433d69b38bf703ca48ae268240802f84dc22cb15552b626d30df8e19fc9d",
+      "batch_1.npz": "f02909ac922795b00221d88cfd4f5b49b3f114ad2ea5f30c3e2ca54c7a16bf66",
+      "batch_2.npz": "2f7298d9217fb3db1dcbbaa572056f6a8f7a870592e252bfc8b87912e199cee0",
+      "batch_3.npz": "ebf060d89bc652b778d8ffa4213cfa0057913bc6d356c5637e74a19fe6c6d8f7",
+      "manifest.json": "048e1b5035d75738999772c2f295d2f858b4d5510e9bbc6fa431dd5f8eb56cd8"
+    }
+  },
+  {
+    "name": "GripFlow-DiT-v1.0.0-truth-fresh.zip",
+    "bytes": 239454816,
+    "sha256": "3d9daa340970f78ff5bdbf4b1d7f059d52f489a94d74725fed8632f6dfa1d3da",
+    "files": {
+      "truth/fresh/000.npz": "cde17859eb263e8d6207192bed89bf3df875b52825c50a120b48dab272d01e8b",
+      "truth/fresh/001.npz": "8ba4ef6b7349099530930de582191a533c60504b25c95057a3d58db4fe2a536c",
+      "truth/fresh/002.npz": "080bb356a19b5ed43a4ca72bf7e89198e17db1943e4226ff3717a086e8e6cdcd",
+      "truth/fresh/003.npz": "2aac83e15f06d43a6c788efc4ff2ca3de6518d7ee61b87ecaac02d4794403193",
+      "truth/fresh/004.npz": "62da0defb80fd1a185a2864b8e9a0bb4d4098d584da06a840003920e63807a97",
+      "truth/fresh/005.npz": "84d85f29bb090c0ed4306ff7355277f0a3834ce42db5fab8335ead2a0ce1c9bc",
+      "truth/fresh/006.npz": "2c64525f5a4144f0bba913be5d02e6864aeef8cb77676259ea456e921809d4af",
+      "truth/fresh/007.npz": "07a0893bbb386218a2caad70db80c7c5c4d102d82962f948d8c4a6c39ea5a90c"
+    }
+  },
+  {
+    "name": "GripFlow-DiT-v1.0.0-truth-dev.zip",
+    "bytes": 358724664,
+    "sha256": "a36bc6dcc3ababc6ac640ca1066922df9a07f88f5997796c33573370ea55e853",
+    "files": {
+      "truth/dev/000.npz": "3c6a9e11d575060253c41bf121c9e477dffe8e64318e1ffe1b9a6f7671d03538",
+      "truth/dev/001.npz": "ae9cee648f2dd4026c79888582efcd801bbab065310cfea6ab17a36022e25fbf",
+      "truth/dev/002.npz": "ae8ca9d63aaf8c0c431ed86fc0630c38d7d3a9ce82645085640673a61664cf9d",
+      "truth/dev/003.npz": "0d092bd4d5dd58a75f4156a6b4bae7d2131b82a2c2e0a8eefebdb70a37f0329e",
+      "truth/dev/004.npz": "997f287cd189883164c445b3c5708befb4ddf025c6dea5415f88ad1327cdaf38",
+      "truth/dev/005.npz": "2a6be5fdd28d3451f72b146f27bec3b04ead88d039a3cea5183e665ecb92a6f2",
+      "truth/dev/006.npz": "85382c6e114d1769ba0a872baeb1e26ab6466988cd24c01954bd8c7bdd7c63e1",
+      "truth/dev/007.npz": "9bf616c0214368402583014aae15e2f255e485773c456852a1141daee07b82ba",
+      "truth/dev/008.npz": "41a8e682a7c7d9014c31c9cb33742fedba94bedf0ed9463f4642f0ad93273029",
+      "truth/dev/009.npz": "e55b4712f9f36005386179b39e25d0d33bca61245729023f31256e4c0b158808",
+      "truth/dev/010.npz": "c57e4718aa4540f8ef9c330fe033af674fd1baeebdf6ded684d851b1615c547a",
+      "truth/dev/011.npz": "293c50f42648bc1bfb7cc180b7bc3f5a3976ce5c1cd062c4c94a1911c06eac1c"
+    }
+  },
+  {
+    "name": "GripFlow-DiT-v1.0.0-truth-test.zip",
+    "bytes": 717486373,
+    "sha256": "014283a3bf04a72f47b55a9a3a7fa8ce301659f0f9756b13995f77ed39703002",
+    "files": {
+      "truth/test/000.npz": "dc867e0ff0464fcd08cfe4036a802f09b8e9b27e2d5e46b69b9fea1881136bd8",
+      "truth/test/001.npz": "67c12e7f0e87eb5313debedcc9ff3e426c37207a4c7be96931a8618da1b1af61",
+      "truth/test/002.npz": "20cd313c73579e38bcec6865a22219c63133be66cd9de26d386d708b8c438058",
+      "truth/test/003.npz": "6d2a102160389b8041384875042fb904c82549355a3c2bed765c640df6f5505c",
+      "truth/test/004.npz": "3c6ed30aa80048ce7f664f50fd7a44bf97b261673f67e4c773d069d6fc054add",
+      "truth/test/005.npz": "e61d24809c49b6fcc67d98a090d32182614efc2a1a5aa8d5f9cc4c2e4e377463",
+      "truth/test/006.npz": "0c091d4b0a39e65b22e4dade0c0c5a645f9b8b4d60e71610fe28af80a2303c16",
+      "truth/test/007.npz": "39f44135b722182e0ea6c31367e3a28c9819ca673396a11a5b065d534a55eda2",
+      "truth/test/008.npz": "fa7ff85c837af2b8e5d0b80681f0281f3dafc54c9def8cecdf4dff94fd39a988",
+      "truth/test/009.npz": "9c9f154afc9fd0800b2055550422d0196d2c1b948159bab03a72e03648f8fd61",
+      "truth/test/010.npz": "c51499cd9aa52249cdf3b54feba55e4a3334677aaa3304b388259413c7cc6a90",
+      "truth/test/011.npz": "80bf0f8dd44a12dbe161bff1cd26bcf809f07d2ac5757f07d6ee9284820c51c0",
+      "truth/test/012.npz": "cf80c61a1ec3461d885cbbe368e462597d93315ec200de600b5e0174a54455dd",
+      "truth/test/013.npz": "ab8d0c20730e555250065596dbfc78349d71dafc4731df8c189529dc88e17584",
+      "truth/test/014.npz": "331cdfa833a0e8a25cd248b8876c98d50fbaff0000233f2add854ef2e6717728",
+      "truth/test/015.npz": "a1e152efe5d05a28509dbc89157a912989bf2440b9a0bceb64d2e5f92d2965f6",
+      "truth/test/016.npz": "ae9dd7fb0e9a5f265c4b71d1a9c83357b75bdf169eb85e8eb91ce59f60946c7f",
+      "truth/test/017.npz": "b49c3238d0b8493cc5e421ab1ffbe9d7b01f9f85fab574105458dbc99d859cb5",
+      "truth/test/018.npz": "01193bf965979e2aed099510f6b94bd5004eadd9743521ad36c0d8b3639aed17",
+      "truth/test/019.npz": "f0a0a2f0bceb82b615e6bca06011db1cfd9bcce1683d64e4931eac3808ebed53",
+      "truth/test/020.npz": "34a6a835797c1c5048211d007ec3d5e071ec705fb1c34ab9e2c947c1895fb4c6",
+      "truth/test/021.npz": "26bd2176fb74b1789adc229c63713819c7f6c049c6e882ae0b677eecdc820d56",
+      "truth/test/022.npz": "4a9768a8397e8da7ebc04e81adc1020d5157e14322795c0127bf5d90d130fa30",
+      "truth/test/023.npz": "d65f96e00833040289d48f0d906810c83f6efffcbb808153e24ad8fa63debf3f"
+    }
+  }
+]
