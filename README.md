@@ -6,7 +6,7 @@
 
 在“回撤阶段施加横向扰动、后续指令相同”的反事实测试中，目标物体运动分支识别准确率由无动作基线的 50.0% 提升至 85.7%（48/56），提高 35.7 个百分点。四线程 CPU 六分支批量推理平均耗时 1.67 s/段，吞吐量约 115 帧/s。
 
-[运行示例](#运行示例) · [模型架构](#模型架构) · [训练](training/README.md) · [评估](benchmark/README.md) · [完整结果](results/README.md) · [技术报告 PDF](https://github.com/Hera714/GripFlow-DiT/releases/download/v1.0.0/GripFlow-DiT-v1.0.0.pdf) · [版本下载](https://github.com/Hera714/GripFlow-DiT/releases/tag/v1.0.0)
+[运行示例](#运行示例) · [模型架构](#模型架构) · [训练](training/README.md) · [评估](benchmark/README.md) · [完整结果](results/README.md) · [版本下载](https://github.com/Hera714/GripFlow-DiT/releases/tag/v1.0.0)
 
 ![同一首帧下，原动作与回撤 +Y 的生成视频及仿真真值对比](docs/grasp.gif)
 
